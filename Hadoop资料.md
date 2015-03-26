@@ -1,6 +1,6 @@
 #Hadoop资料  
 
-1. http://zengzhaozheng.blog.51cto.com/8219051/1347777  
+1. http://zengzhaozheng.blog.51cto.com/8219051/1347777   
 > 源码分析：hadoop的作业切分和任务本地性分析  
 > 源于问题“如何向hdfs上传大文件”  
 > 此blog还有其他部分的hadoop源码分析：  
