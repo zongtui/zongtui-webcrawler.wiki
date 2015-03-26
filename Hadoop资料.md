@@ -8,6 +8,7 @@
 >> *hadoop作业初始化过程详解（源码分析第三篇）*  
 >> *JobTracker之作业恢复与权限管理机制（源码分析第四篇）*  
 >> *JobTracker之辅助线程和对象映射模型分析（源码分析第五篇）*  
+
 2. http://weixiaolu.iteye.com/blog/1504898  
 > 分析hadoop的RPC机制  
 
