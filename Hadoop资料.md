@@ -1,8 +1,4 @@
-#Hadoop资料
-
-#基于hadoop思维的分布式网络爬虫
-
-##资料分享：
+#Hadoop资料  
 
 1. http://zengzhaozheng.blog.51cto.com/8219051/1347777  
 > 源码分析：hadoop的作业切分和任务本地性分析  
