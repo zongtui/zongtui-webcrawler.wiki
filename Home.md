@@ -2,14 +2,12 @@
 
 ##资料分享：
 
-> 1. http://www.cnblogs.com/skyme/p/4362289.html  
-> >  老大整理的分布式爬虫框架，一共4种  
-- 2. http://www.oschina.net/p/cola  
-     python实现的分布式爬虫cola的中文介绍讲解，参考意义比较大，符合项目架构构想
-
-- 3. https://github.com/chineking/cola
-
-     分布式爬虫cola的源码地址
+1. http://www.cnblogs.com/skyme/p/4362289.html  
+   老大整理的分布式爬虫框架，一共4种  
+2. http://www.oschina.net/p/cola  
+   python实现的分布式爬虫cola的中文介绍讲解，参考意义比较大，符合项目架构构想  
+3. https://github.com/chineking/cola  
+   分布式爬虫cola的源码地址  
 - 4. http://zengzhaozheng.blog.51cto.com/8219051/1347777
 
      源码分析：hadoop的作业切分和任务本地性分析
