@@ -12,13 +12,13 @@
    分布式爬虫cola的源码地址  
 
 4. http://zengzhaozheng.blog.51cto.com/8219051/1347777  
-   源码分析：hadoop的作业切分和任务本地性分析  
-   源于问题“如何向hdfs上传大文件”  
-   此blog还有其他部分的hadoop源码分析：  
-        *hadoop作业提交过程分析（源码分析第二篇）*  
-        *hadoop作业初始化过程详解（源码分析第三篇）*  
-        *JobTracker之作业恢复与权限管理机制（源码分析第四篇）*  
-        *JobTracker之辅助线程和对象映射模型分析（源码分析第五篇）*  
+   > 源码分析：hadoop的作业切分和任务本地性分析  
+   > 源于问题“如何向hdfs上传大文件”  
+   > 此blog还有其他部分的hadoop源码分析：  
+        > *hadoop作业提交过程分析（源码分析第二篇）*  
+        > *hadoop作业初始化过程详解（源码分析第三篇）*  
+        > *JobTracker之作业恢复与权限管理机制（源码分析第四篇）*  
+        > *JobTracker之辅助线程和对象映射模型分析（源码分析第五篇）*  
 5. http://weixiaolu.iteye.com/blog/1504898  
    分析hadoop的RPC机制  
 
